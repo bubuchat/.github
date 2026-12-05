@@ -39,8 +39,8 @@ We're **Bubuchat** – a collective of three passionate developers who believe t
 </a><br>
 <sub>JavaScript • PHP • SQL • C</sub><br>
 <br>
-<a href="https://github.com/skykiller099">
-<img src="https://img.shields.io/github/followers/skykiller099?label=Follow&style=social" alt="GitHub"/>
+<a href="https://github.com/theoamores">
+<img src="https://img.shields.io/github/followers/theoamores?label=Follow&style=social" alt="GitHub"/>
 </a>
 </td>
 <td align="center" width="33%">
