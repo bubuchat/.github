@@ -33,9 +33,9 @@ We're **Bubuchat** – a collective of three passionate developers who believe t
 <table align="center">
 <tr>
 <td align="center" width="33%">
-<a href="https://github.com/skykiller099">
-<img src="https://github.com/skykiller099.png" width="120px;" alt="Skykiller099" style="border-radius: 50%;"/><br>
-<sub><b>🎮 Skykiller099</b></sub>
+<a href="https://github.com/theoamores">
+<img src="https://github.com/theoamores.png" width="120px;" alt="Théo Amores" style="border-radius: 50%;"/><br>
+<sub><b>🎮 Théo Amores</b></sub>
 </a><br>
 <sub>JavaScript • PHP • SQL • C</sub><br>
 <br>
